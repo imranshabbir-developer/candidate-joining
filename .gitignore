@@ -1,0 +1,25 @@
+# Dependencies & environments
+**/venv/
+**/node_modules/
+**/.env
+**/.env.*
+!**/.env.example
+
+# Build / cache
+**/__pycache__/
+**/*.py[cod]
+**/dist/
+**/.vite/
+**/*.sqlite3
+**/staticfiles/
+
+# Uploads & OS
+**/media/
+.DS_Store
+Thumbs.db
+
+# IDE / agent
+.idea/
+.vscode/
+*.log
+agent-tools/
